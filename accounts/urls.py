@@ -1,5 +1,5 @@
 
-from django.urls import path
+from django.urls import path, include
 from django.contrib.auth import views as auth_views
 from . import views
 from events.views import my_bookings
@@ -49,4 +49,8 @@ urlpatterns = [
         views.create_organization_account,
         name="create_organization_account",
     ),
+
+
+    #google auth
+    path("", include("allauth.urls"))
 ]

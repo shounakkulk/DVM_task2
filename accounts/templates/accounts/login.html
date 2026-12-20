@@ -1,3 +1,5 @@
+{% load socialaccount %}
+
 <h1>Login</h1>
 
 <form method="post">
@@ -5,6 +7,14 @@
     {{ form.as_p }}
     <button type="submit">Login</button>
 </form>
+
+<hr>
+
+<h3>Or</h3>
+
+<a href="{% provider_login_url 'google' %}">
+    Google signin
+</a>
 
 <hr>
 
